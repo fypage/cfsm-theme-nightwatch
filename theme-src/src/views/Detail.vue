@@ -108,7 +108,7 @@
         </div>
 
         <div v-if="hasPingHistory" class="chart-block">
-          <div class="block-head"><span class="block-title">延时</span><span class="block-note">三网探测（毫秒）</span></div>
+          <div class="block-head"><span class="block-title">延时</span><span class="block-note">探测延迟（毫秒）</span></div>
           <LineChart :points="chartPoints" :series="pingSeries" :height="150" />
         </div>
 

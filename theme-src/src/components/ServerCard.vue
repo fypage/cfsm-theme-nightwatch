@@ -55,7 +55,7 @@
 
     <div v-if="spark && sparkHasData" class="spark-wrap">
       <div class="spark-head">
-        <span class="foot-label">三网延时</span>
+        <span class="foot-label">探测延时</span>
         <span class="spark-legend">
           <em v-for="n in sparkNames" :key="n.key"><i :style="{ background: n.color }"></i>{{ n.label }}</em>
         </span>
