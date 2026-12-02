@@ -25,9 +25,10 @@ function paint() {
   const dpr = Math.min(window.devicePixelRatio || 1, 2)
   const w = el.clientWidth || 240
   const h = props.height
-  el.width = Math.round(w * dpr)
-  el.height = Math.round(h * dpr)
-  el.style.height = h + 'px'
+  const dw = Math.round(w * dpr), dh = Math.round(h * dpr)
+  if (el.width !== dw) el.width = dw
+  if (el.height !== dh) el.height = dh
+  if (el.style.height !== h + 'px') el.style.height = h + 'px'
   const ctx = el.getContext('2d')
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
   ctx.clearRect(0, 0, w, h)

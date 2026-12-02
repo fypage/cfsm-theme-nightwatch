@@ -72,9 +72,9 @@ html, body {
 
 body {
   background-image:
-    radial-gradient(1100px 520px at 82% -12%, var(--glow), transparent 62%),
-    radial-gradient(760px 420px at 4% 0%, rgba(111, 178, 255, .07), transparent 60%);
-  background-attachment: fixed;
+    radial-gradient(900px 420px at 82% -8%, var(--glow), transparent 62%),
+    radial-gradient(620px 340px at 4% 0%, rgba(111, 178, 255, .06), transparent 60%);
+  background-repeat: no-repeat;
   min-height: 100vh;
 }
 
